@@ -57,8 +57,10 @@ Seq.delay (fun ()-> nat)
 
 Seq.item 2 nat
 
+// if seq = x::xs gives x
 Seq.head nat
 
+// if seq = x::xs. gives xs
 Seq.tail sq
 
 Seq.append nat nat
@@ -66,6 +68,12 @@ Seq.append nat nat
 Seq.take 5 nat
 
 Seq.filter (fun a -> a%2=0) nat
+
+Seq.map (fun a -> a+2) nat
+// if your function outputs a sequence, and you dont want a sequence of sequences use Seq.collect
+
+Seq.collect (fun a -> (Seq.take a nat)) nat
+
 
 // sieve
 

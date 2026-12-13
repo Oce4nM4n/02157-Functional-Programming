@@ -60,3 +60,5 @@ let revE ls =
 // This is not always possible, especially if you need to "branch"
 // and consider multiple things independently and then evaluate
 
+// Does not need an accumulator, just means after you do a recursive call, you don't use the value
+// to perform more computations, you just output it

@@ -20,7 +20,7 @@ let nat = Seq.initInfinite (fun n -> n + 1)
 let negNat = Seq.initInfinite (fun n -> -n)
 let Z = Seq.append negNat nat
 
-let dia n = if n=0 then Set.singleton (0,0) else
+let dia n = if n=0 then Seq.singleton (0,0) else
  Seq.map (fun a -> (a, (n-a))) (seq [0..n])
 
 //first quadrant
